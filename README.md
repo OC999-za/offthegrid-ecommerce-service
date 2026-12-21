@@ -1,6 +1,6 @@
 # OffTheGrid — WCF Service (Backend)
 
-Youtube video presentation: [](https://youtu.be/rh1yDe9KVV8)
+Youtube video presentation: [Presentation](https://youtu.be/rh1yDe9KVV8)
 
 The data and business-logic layer for the **OffTheGrid** e-commerce project. It exposes
 a WCF service (`Service2.svc`) consumed by the OffTheGrid website, and uses LINQ to SQL
